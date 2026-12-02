@@ -1,11 +1,10 @@
 # SkyCast - Weather Forecast App
 
-A weather app built with React. Search any city in the world, use your current
-location, and get current conditions, an hour-by-hour forecast for the next
-24 hours and a 7-day outlook. Data comes from the free
-[Open-Meteo](https://open-meteo.com) API, so no API key or signup is needed.
+A weather app on the free Open-Meteo API. Search any city or use your location for current conditions, a 24-hour forecast and a 7-day outlook, with no key and no signup.
 
 **Live demo:** https://malakmo7amed309.github.io/weather-app/
+
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -27,16 +26,6 @@ location, and get current conditions, an hour-by-hour forecast for the next
 - Open-Meteo forecast + geocoding APIs (free, no key required)
 - Browser Geolocation API and `localStorage`
 - Plain modern CSS (custom properties, grid, flexbox)
-
-## Screenshots
-
-| Current + hourly + daily | Search |
-| --- | --- |
-| ![Home](docs/screenshot-home.png) | ![Search](docs/screenshot-search.png) |
-
-| Mobile |
-| --- |
-| ![Mobile](docs/screenshot-mobile.png) |
 
 ## Run locally
 
